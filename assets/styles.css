@@ -497,3 +497,124 @@ button:focus-visible {
         display: none;
     }
 }
+/* =====================================
+   WHAT I BROUGHT PAGE
+===================================== */
+
+
+/* Main Reflection Boxes */
+
+.reflection-box {
+    background: var(--paper);
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow: var(--shadow);
+
+    line-height: 1.8;
+}
+
+.reflection-box p {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+
+/* Faith and Attitude Layout */
+
+.reflection-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 35px;
+}
+
+.reflection-grid h2 {
+    color: var(--green-700);
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+}
+
+
+/* Image Gallery */
+
+.reflection-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+
+/* Image Cards */
+
+.reflection-image {
+    margin: 0;
+
+    background: var(--paper);
+
+    border: 1px solid var(--line);
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+}
+
+
+/* Images */
+
+.reflection-image img {
+    display: block;
+
+    width: 100%;
+    height: 320px;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Image Descriptions */
+
+.reflection-image figcaption {
+    padding: 20px;
+
+    color: var(--muted);
+
+    background: var(--paper);
+
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .reflection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-image img {
+        height: 250px;
+    }
+
+    .reflection-box {
+        padding: 22px;
+    }
+
+}
